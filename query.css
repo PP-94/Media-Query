@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+    header{
+        height: 15vh;
+        background-color: white;
+        top: 0;
+        position: sticky;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px 10px;
+     }
+        .nav{
+        display: flex;
+        gap: 10px;
+     }
+     .nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+     }
+     .icon{
+        font-size: 30px;
+        display: none;
+     }
+     #hero-section{
+        height: 80vh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-image:url(./IMG-20260609-WA0027.jpg);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+
+
+     }
+     #hero-section h1{
+        font-size:5vw;
+     }
+     #hero-section p{
+        font-size:3vw;
+
+     }
+     #hero-section button{
+        border:none;
+        background: linear-gradient(rgb(211, 204, 227));
+        padding: 10px 20px;
+        font-size: 20px;
+        font-weight: 800px;
+        border-radius: 10px;
+        color: black
+     }
+     /*......about us.......*/
+
+     #about h1{
+        text-align: center;
+        padding: 10px 0px;
+     }
+     .about-us{
+        display: flex;
+        gap: 50px;
+        padding: 0px 40px;
+     }
+     .about-us article{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+     }
+     .about-us button{
+        background: linear-gradient( to left, green, red, green);
+        width: 10% ;
+        border: none;
+        padding: 10px;
+        border-radius: 10px;
+
+     }
+
+
+
+@media  only screen and (max-width: 1000px){
+nav a{
+    display: none;
+}
+.icon{
+    display: block;
+}
+#bodysection{
+    background-size: cover;
+}
+#about section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+#about article{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+#about img{
+    width:100%;
+}
+
+#about article p{
+    text-align: justify;
+    font-weight: 800;
+    font-size: bold;
+}
+#about button{
+    width: 20w;
+}
+
+
+}
+
+    
+
+     @media only screen and (max-width: 700px){
+       .nav a{
+               display: none;
+        }
+        .icon{
+               display: block;
+        }
+        }
+     @media only screen and (max-width: 500px) {
+        header{
+                background-color: red;
+            }
+        }
+     @media only screen and (max-width: 300px){
+         header{
+                background-color: blue;
+            }
+        }
+
+     
+  
+
